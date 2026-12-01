@@ -11,7 +11,6 @@ int main() {
 
     printf("Name: ");
     scanf("%s", s.name);
-
     printf("Roll: ");
     scanf("%d", &s.roll_no);
 
